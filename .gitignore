@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local packaged binaries and debug symbols
+/Shippable/
+*.exe
+*.pdb
+
+# This workspace uses the root Cargo.lock.
+/CustomSearchTool/Cargo.lock
+
+# Editor and OS files
+/.vscode/
+/.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

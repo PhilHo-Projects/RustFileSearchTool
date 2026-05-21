@@ -1,0 +1,12 @@
+[package]
+name = "custom_search_tool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.30"
+log = "0.4"
+env_logger = "0.11"
+rfd = "0.15"
+deunicode = "1.6"
+walkdir = "2.5"
